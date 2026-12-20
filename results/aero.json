@@ -1,0 +1,8 @@
+{
+  "aspect_ratio": 2.025,
+  "lift_slope_per_rad": 2.6254706927056444,
+  "CD_at_CL0.6": 0.2000131514939315,
+  "glide_ratio_at_CL0.6": 2.991081418142935,
+  "simulator_glide_ratio": 3.0,
+  "max_glide_ratio": 3.0891078815713824
+}

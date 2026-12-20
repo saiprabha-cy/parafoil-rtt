@@ -1,0 +1,8 @@
+{
+  "cold gas N2 (Isp 70 s, assumed) propellant_kg": 27.690491911465863,
+  "cold gas N2 (Isp 70 s, assumed) burn_time_s": 216.0064474460269,
+  "hydrazine monoprop (Isp 220 s, assumed) propellant_kg": 9.262085953099874,
+  "hydrazine monoprop (Isp 220 s, assumed) burn_time_s": 227.07508802991717,
+  "bipropellant (Isp 290 s, assumed) propellant_kg": 7.0664546734637845,
+  "bipropellant (Isp 290 s, assumed) burn_time_s": 228.369225452521
+}

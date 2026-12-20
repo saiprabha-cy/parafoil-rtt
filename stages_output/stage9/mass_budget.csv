@@ -1,0 +1,11 @@
+item,mass_kg,source
+Payload experiments,20,assumed
+Module structure,18,assumed
+Recovery actuators,4,assumed
+Battery,1.2,assumed
+Avionics and box,0.8,assumed
+Harness and fittings,2,assumed
+Margin,4,assumed
+Module total,50,sum
+Canopy and lines,7,assumed
+Under-canopy total,57,used in simulator

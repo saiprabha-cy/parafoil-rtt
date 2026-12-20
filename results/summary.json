@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "guided": {
+      "runs": 500,
+      "median_m": 67.4716478653696,
+      "p90_m": 173.47815450827522,
+      "max_m": 326.0086901226651,
+      "within_100m_pct": 67.60000000000001,
+      "median_heading_error_from_upwind_deg": 24.67516476914761,
+      "into_wind_within_45deg_pct": 82.09718670076727,
+      "ekf_rmse_m": 0.9606884078775808,
+      "gps_rmse_m": 3.5368898443163994
+    },
+    "gps_lost_below_500m": {
+      "runs": 500,
+      "median_m": 127.02755814570281,
+      "p90_m": 234.24988769480876,
+      "max_m": 392.71785565531593,
+      "within_100m_pct": 33.4,
+      "median_heading_error_from_upwind_deg": 17.554582798735108,
+      "into_wind_within_45deg_pct": 85.6777493606138,
+      "ekf_rmse_m": 0.9502146915073743,
+      "gps_rmse_m": 3.536507402282072
+    },
+    "gps_lost_below_200m": {
+      "runs": 500,
+      "median_m": 80.61082991165617,
+      "p90_m": 169.21880188009672,
+      "max_m": 297.01545854379737,
+      "within_100m_pct": 61.8,
+      "median_heading_error_from_upwind_deg": 17.866088983885724,
+      "into_wind_within_45deg_pct": 83.12020460358056,
+      "ekf_rmse_m": 0.9581635886807436,
+      "gps_rmse_m": 3.535336069814345
+    },
+    "unguided": {
+      "runs": 500,
+      "median_m": 2312.6484776630878,
+      "p90_m": 3440.833639827982,
+      "max_m": 4742.286277160812,
+      "within_100m_pct": 0.2,
+      "median_heading_error_from_upwind_deg": 88.79279512327494,
+      "into_wind_within_45deg_pct": 25.575447570332482,
+      "ekf_rmse_m": 0.9240066826255122,
+      "gps_rmse_m": 3.536639503768435
+    }
+  },
+  "requirements": {
+    "R1 median miss < 100 m (nominal)": true,
+    "R2 90th percentile < 200 m (nominal)": true,
+    "R3 median miss < 150 m with GPS lost below 200 m": true,
+    "R4 EKF position error below raw GPS error": true
+  }
+}

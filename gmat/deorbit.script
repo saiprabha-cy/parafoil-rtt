@@ -1,0 +1,41 @@
+%  GMAT mission: find the retrograde burn that lowers perigee to 50 km, then coast to 120 km.
+%  NOT RUN during package build. Expected: dV about -0.102 km/s (compare results/orbit.json)
+Create Spacecraft Sat;
+Sat.DateFormat = UTCGregorian;
+Sat.Epoch = '13 Dec 2026 00:00:00.000';
+Sat.CoordinateSystem = EarthMJ2000Eq;
+Sat.DisplayStateType = Keplerian;
+Sat.SMA = 6778.137;
+Sat.ECC = 0.0001;
+Sat.INC = 97;
+Sat.RAAN = 0;
+Sat.AOP = 0;
+Sat.TA = 0;
+
+Create ForceModel FM;
+FM.CentralBody = Earth;
+FM.PointMasses = {Earth};
+
+Create Propagator Prop;
+Prop.FM = FM;
+
+Create ImpulsiveBurn Deorbit;
+Deorbit.CoordinateSystem = Local;
+Deorbit.Origin = Earth;
+Deorbit.Axes = VNB;
+
+Create DifferentialCorrector DC;
+
+Create ReportFile RF;
+RF.Filename = 'deorbit_report.txt';
+
+BeginMissionSequence;
+
+Target DC;
+   Vary DC(Deorbit.Element1 = -0.08, {Perturbation = 0.0001, Lower = -0.5, Upper = 0, MaxStep = 0.02});
+   Maneuver Deorbit(Sat);
+   Achieve DC(Sat.Earth.RadPer = 6428.137, {Tolerance = 0.01});
+EndTarget;
+
+Propagate Prop(Sat) {Sat.Earth.Altitude = 120};
+Report RF Deorbit.Element1 Sat.ElapsedSecs Sat.Earth.Altitude Sat.EarthMJ2000Eq.VMAG;

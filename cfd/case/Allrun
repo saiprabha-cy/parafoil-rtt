@@ -1,0 +1,8 @@
+#!/bin/sh
+# Needs OpenFOAM (openfoam.com v2306 or later). The mesh is already in constant/polyMesh.
+cd "$(dirname "$0")" || exit 1
+rm -rf 0 && cp -r 0.orig 0
+checkMesh > log.checkMesh 2>&1
+simpleFoam > log.simpleFoam 2>&1
+touch case.foam
+echo "Done. Force coefficients: postProcessing/forceCoeffs/0/coefficient.dat"

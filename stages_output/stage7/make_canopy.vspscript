@@ -1,0 +1,21 @@
+void main()
+{
+    string wing = AddGeom( "WING", "" );
+    SetParmVal( wing, "Span", "XSec_1", 2.25 );
+    SetParmVal( wing, "Root_Chord", "XSec_1", 2.22 );
+    SetParmVal( wing, "Tip_Chord", "XSec_1", 2.22 );
+    SetParmVal( wing, "Sweep", "XSec_1", 0.0 );
+    SetParmVal( wing, "Dihedral", "XSec_1", 0.0 );
+    Update();
+    string surf = GetXSecSurf( wing, 0 );
+    for ( int i = 0; i < GetNumXSec( surf ); i++ )
+    {
+        ChangeXSecShape( surf, i, XS_FOUR_SERIES );
+        string xsec = GetXSec( surf, i );
+        SetParmVal( GetXSecParm( xsec, "Camber" ), 0.04 );
+        SetParmVal( GetXSecParm( xsec, "CamberLoc" ), 0.4 );
+        SetParmVal( GetXSecParm( xsec, "ThickChord" ), 0.15 );
+    }
+    Update();
+    WriteVSPFile( "C:/Users/saipr/Downloads/parafoil_rtt_v3/parafoil_rtt/stages_output/stage7/canopy.vsp3", SET_ALL );
+}

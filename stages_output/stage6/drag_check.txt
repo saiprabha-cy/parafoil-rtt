@@ -1,0 +1,4 @@
+Modified Newtonian drag coefficient: 1.43
+Value assumed in entry.py: 1.20
+Difference: 19 %
+State this difference in your report. Newtonian theory holds only at hypersonic speed.

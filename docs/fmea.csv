@@ -1,0 +1,11 @@
+failure,effect,detection,response,S,O,D,RPN
+GPS loss,position drifts,fix age > 2 s,dead reckon; reduce brake to 0.4,7,5,2,70
+IMU failure,turns cannot be damped,sample age > 0.3 s,neutral brakes,9,2,2,36
+Barometer blocked,wrong height; late final,disagrees with GPS height,use GPS height (not yet coded),7,3,4,84
+Magnetometer disturbed,wrong heading,disagrees with GPS course,down-weight (not yet coded),6,5,5,150
+One servo jams,spiral,yaw rate without command,release other brake (not yet coded),10,3,3,90
+Line twist at opening,no steering,gyro oscillation,wait; hold neutral,8,4,4,128
+Battery brownout,total loss of control,voltage sense,separate servo supply,10,2,3,60
+Wind above airspeed,cannot reach target,estimated wind > 11 m/s,"fly into wind, minimise drift (not yet coded)",6,3,2,36
+Early release signal,canopy logic starts early,needs breakwire AND acceleration,two-condition check (partly coded),9,2,4,72
+Software hang,frozen brake command,watchdog timeout,reset to neutral (not yet coded),10,2,2,40

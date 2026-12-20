@@ -1,0 +1,41 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object controlDict;
+}
+
+application     simpleFoam;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         3000;
+deltaT          1;
+writeControl    timeStep;
+writeInterval   500;
+purgeWrite      2;
+writeFormat     ascii;
+writePrecision  8;
+runTimeModifiable true;
+
+functions
+{
+    forceCoeffs
+    {
+        type            forceCoeffs;
+        libs            (forces);
+        writeControl    timeStep;
+        writeInterval   10;
+        patches         (airfoil);
+        rho             rhoInf;
+        rhoInf          1.225;
+        magUInf         12;
+        lRef            2.22;
+        Aref            0.222;          // chord x 0.1 m thickness of the 2D slab
+        CofR            (0.555 0 0);    // quarter chord
+        liftDir         (-0.069756 0.997564 0);
+        dragDir         (0.997564 0.069756 0);
+        pitchAxis       (0 0 1);
+    }
+}

@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pillow
+# optional:
+# rocketcea
+# python-docx
+# python-pptx

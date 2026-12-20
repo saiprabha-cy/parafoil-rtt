@@ -1,0 +1,9 @@
+{
+  "ballistic_coefficient_kgm2": 99.47183943243459,
+  "peak_decel_g": 7.388363365624378,
+  "peak_heat_flux_Wcm2": 74.08100847540726,
+  "total_heat_load_MJm2": 129.50223229622392,
+  "time_to_6km_s": 684.459646671836,
+  "speed_at_6km_mps": 54.94560817152265,
+  "downrange_km": 3110.4167886892824
+}

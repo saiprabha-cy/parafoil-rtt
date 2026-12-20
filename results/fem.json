@@ -1,0 +1,35 @@
+{
+  "mesh_study": [
+    {
+      "elements": 228,
+      "nodes": 423,
+      "max_von_mises_MPa": 122.1640797026719,
+      "max_displacement_mm": 0.02909964596267985
+    },
+    {
+      "elements": 740,
+      "nodes": 1245,
+      "max_von_mises_MPa": 140.7216355799952,
+      "max_displacement_mm": 0.029494598853948856
+    },
+    {
+      "elements": 2688,
+      "nodes": 3872,
+      "max_von_mises_MPa": 148.80548450012841,
+      "max_displacement_mm": 0.029607626926318794
+    },
+    {
+      "elements": 6048,
+      "nodes": 8496,
+      "max_von_mises_MPa": 153.4045031020265,
+      "max_displacement_mm": 0.029656819333970803
+    }
+  ],
+  "hand_calculation": {
+    "net_section_stress_MPa": 32.7,
+    "bearing_stress_MPa": 98.1,
+    "peak_pin_pressure_MPa": 124.90479933851947
+  },
+  "change_last_refinement_pct": 3.0906243928758625,
+  "safety_factor_on_yield": 3.2789128730169286
+}

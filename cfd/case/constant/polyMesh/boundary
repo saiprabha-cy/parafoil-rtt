@@ -1,0 +1,30 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class polyBoundaryMesh;
+    location "constant/polyMesh";
+    object boundary;
+}
+
+3
+(
+    airfoil
+    {
+        type wall;
+        nFaces 200;
+        startFace 31800;
+    }
+    farfield
+    {
+        type patch;
+        nFaces 200;
+        startFace 32000;
+    }
+    frontAndBack
+    {
+        type empty;
+        nFaces 32000;
+        startFace 32200;
+    }
+)

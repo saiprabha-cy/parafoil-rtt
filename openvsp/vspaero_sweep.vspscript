@@ -1,0 +1,28 @@
+void main()
+{
+    ReadVSPFile( "canopy.vsp3" );
+    Update();
+    ExportFile( "canopy_openvsp.stl", SET_ALL, EXPORT_STL );
+    string cgn = "VSPAEROComputeGeometry";
+    SetAnalysisInputDefaults( cgn );
+    SetIntAnalysisInput( cgn, "GeomSet", {SET_ALL} );
+    SetIntAnalysisInput( cgn, "ThinGeomSet", {SET_NONE} );
+    SetIntAnalysisInput( cgn, "Symmetry", {0} );
+    ExecAnalysis( cgn );
+    string sw = "VSPAEROSweep";
+    SetAnalysisInputDefaults( sw );
+    SetIntAnalysisInput( sw, "GeomSet", {SET_ALL} );
+    SetIntAnalysisInput( sw, "ThinGeomSet", {SET_NONE} );
+    SetIntAnalysisInput( sw, "RefFlag", {0} );
+    SetDoubleAnalysisInput( sw, "Sref", {9.99} );
+    SetDoubleAnalysisInput( sw, "bref", {4.5} );
+    SetDoubleAnalysisInput( sw, "cref", {2.22} );
+    SetDoubleAnalysisInput( sw, "MachStart", {0.03} );
+    SetIntAnalysisInput( sw, "MachNpts", {1} );
+    SetDoubleAnalysisInput( sw, "AlphaStart", {-2.0} );
+    SetDoubleAnalysisInput( sw, "AlphaEnd", {10.0} );
+    SetIntAnalysisInput( sw, "AlphaNpts", {7} );
+    SetIntAnalysisInput( sw, "NCPU", {2} );
+    SetIntAnalysisInput( sw, "WakeNumIter", {6} );
+    ExecAnalysis( sw );
+}

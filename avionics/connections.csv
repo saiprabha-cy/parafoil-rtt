@@ -1,0 +1,16 @@
+net,ESP32_pin,device,device_pin,notes
+3V3,3V3,IMU + barometer + magnetometer,VCC,regulated 3.3 V
+GND,GND,all modules,GND,single common ground
+I2C_SDA,GPIO21,ICM-20948 and BMP390,SDA,4.7k pull-up to 3V3 (check breakout first)
+I2C_SCL,GPIO22,ICM-20948 and BMP390,SCL,4.7k pull-up to 3V3
+GPS_RX,GPIO16,u-blox GNSS,TX,UART2
+GPS_TX,GPIO17,u-blox GNSS,RX,UART2
+BRAKE_L,GPIO25,left winch servo,SIG,PWM; servo powered from its own BEC
+BRAKE_R,GPIO26,right winch servo,SIG,PWM
+BREAKWIRE,GPIO27,release pin,-,internal pull-up; open = released
+VBAT_SENSE,GPIO34,battery divider 100k/27k,-,12.6 V reads 2.68 V
+SPI_SCK,GPIO18,microSD and LoRa,SCK,
+SPI_MISO,GPIO19,microSD and LoRa,MISO,
+SPI_MOSI,GPIO23,microSD and LoRa,MOSI,
+SD_CS,GPIO5,microSD,CS,
+LORA_CS,GPIO4,LoRa radio,NSS,check local frequency rules
