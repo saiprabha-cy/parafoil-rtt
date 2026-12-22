@@ -272,7 +272,6 @@ The study is a design-stage analysis. The following limits apply to every result
 - **Propulsion.** The stage 3 propellant mass uses an assumed 220 s hydrazine specific impulse. The CEA results are for a different propellant pair and are shown as a trade study. The OpenRocket model is a small model rocket and does not represent the orbital propulsion system.
 - **Aerodynamics.** The VSPAERO drag excludes line and payload drag and is not used as the system glide ratio.
 - **Hardware.** The avionics are a design concept. No board has been built and the flight software has not run on target hardware.
-- **Toolchain.** The ParaView renders, the FreeCAD GUI screenshots and the first OpenVSP sweep were produced on a Linux build. The stage runner, C tests, FreeCAD scripts, OpenVSP 3.46.0 with VSPAERO, GMAT, OpenRocket, CEARUN and the KiCad rules check were run on Windows. The rules check is the only electrical verification of the schematic.
 
 ## 9. Roadmap
 
