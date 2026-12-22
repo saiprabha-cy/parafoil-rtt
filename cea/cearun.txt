@@ -1,0 +1,316 @@
+*******************************************************************************
+
+         NASA-GLENN CHEMICAL EQUILIBRIUM PROGRAM CEA2, FEBRUARY 5, 2004
+                   BY  BONNIE MCBRIDE AND SANFORD GORDON
+      REFS: NASA RP-1311, PART I, 1994 AND NASA RP-1311, PART II, 1996
+
+ *******************************************************************************
+
+
+
+  
+ ### CEA analysis performed on Sun 20-Dec-2026 13:29:53
+  
+ # Problem Type: "Rocket" (Infinite Area Combustor)
+  
+ prob case = _______________5754 ro equilibrium
+  
+ # Pressure (1 value):
+ p,psia= 150
+ # Supersonic Area Ratio (1 value):
+ supar= 50
+  
+ # Oxidizer/Fuel Wt. ratio (4 values):
+ o/f = 1.6, 1.8, 2, 2.2
+  
+ # You selected the following fuels and oxidizers:
+ reac
+ fuel CH6N2(L),MMH      wt%=100.0000  t,k= 298.150
+ oxid N2O4              wt%=100.0000
+  
+ # You selected these options for output:
+ # short version of output
+ output short
+ # Proportions of any products will be expressed as Mass Fractions.
+ output massf
+ # Heat will be expressed as siunits
+ output siunits
+  
+ # Input prepared by this script:/var/www/sites/cearun/cgi-bin/CEARUN/prepareInpu
+ tFile.cgi
+  
+ ### IMPORTANT:  The following line is the end of your CEA input file!
+ end
+
+
+
+
+
+              THEORETICAL ROCKET PERFORMANCE ASSUMING EQUILIBRIUM
+
+           COMPOSITION DURING EXPANSION FROM INFINITE AREA COMBUSTOR
+
+ Pin =   150.0 PSIA
+ CASE = _______________
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ FUEL        CH6N2(L),MMH                 1.0000000     54200.000    298.150
+ OXIDANT     N2O4                         1.0000000         0.000      0.000
+
+ O/F=    1.60000  %FUEL= 38.461538  R,EQ.RATIO= 1.560254  PHI,EQ.RATIO= 1.560254
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7528   742.08
+ P, BAR            10.342   5.9003  0.01394
+ T, K             3060.69  2855.29   929.68
+ RHO, KG/CU M    8.1894-1 5.0540-1 3.7229-3
+ H, KJ/KG          452.47  -229.37 -4573.73
+ U, KJ/KG         -810.40 -1396.82 -4948.08
+ G, KJ/KG        -38671.3 -36727.5 -16457.4
+ S, KJ/(KG)(K)    12.7827  12.7827  12.7827
+
+ M, (1/n)          20.151   20.335   20.649
+ (dLV/dLP)t      -1.01294 -1.00803 -1.00000
+ (dLV/dLT)p        1.2608   1.1722   1.0000
+ Cp, KJ/(KG)(K)    4.3823   3.6980   2.0072
+ GAMMAs            1.1584   1.1681   1.2510
+ SON VEL,M/SEC     1209.5   1167.8    684.3
+ MACH NUMBER        0.000    1.000    4.633
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   50.000
+ CSTAR, M/SEC               1752.3   1752.3
+ CF                         0.6664   1.8093
+ Ivac, M/SEC                2167.5   3288.6
+ Isp, M/SEC                 1167.8   3170.6
+
+
+ MASS FRACTIONS
+
+ *CO              0.18744  0.18422  0.07645
+ *CO2             0.07289  0.07795  0.24728
+ *H               0.00121  0.00084  0.00000
+ *H2              0.01692  0.01689  0.02471
+ H2O              0.28154  0.28819  0.23034
+ *NO              0.00327  0.00168  0.00000
+ *N2              0.41969  0.42043  0.42122
+ *O               0.00108  0.00046  0.00000
+ *OH              0.01435  0.00864  0.00000
+ *O2              0.00159  0.00070  0.00000
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
+
+
+
+
+
+
+
+
+
+
+              THEORETICAL ROCKET PERFORMANCE ASSUMING EQUILIBRIUM
+
+           COMPOSITION DURING EXPANSION FROM INFINITE AREA COMBUSTOR
+
+ Pin =   150.0 PSIA
+ CASE = _______________
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ FUEL        CH6N2(L),MMH                 1.0000000     54200.000    298.150
+ OXIDANT     N2O4                         1.0000000         0.000      0.000
+
+ O/F=    1.80000  %FUEL= 35.714286  R,EQ.RATIO= 1.386892  PHI,EQ.RATIO= 1.386892
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7390   691.17
+ P, BAR            10.342   5.9470  0.01496
+ T, K             3150.32  2971.42  1068.38
+ RHO, KG/CU M    8.3054-1 5.1210-1 3.6822-3
+ H, KJ/KG          420.15  -245.47 -4729.21
+ U, KJ/KG         -825.07 -1406.76 -5135.58
+ G, KJ/KG        -38924.3 -37355.6 -18072.2
+ S, KJ/(KG)(K)    12.4890  12.4890  12.4890
+
+ M, (1/n)          21.035   21.274   21.860
+ (dLV/dLP)t      -1.02057 -1.01475 -1.00000
+ (dLV/dLT)p        1.4093   1.3114   1.0000
+ Cp, KJ/(KG)(K)    5.3920   4.7194   1.9023
+ GAMMAs            1.1429   1.1464   1.2499
+ SON VEL,M/SEC     1193.0   1153.8    712.7
+ MACH NUMBER        0.000    1.000    4.503
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   50.000
+ CSTAR, M/SEC               1750.4   1750.4
+ CF                         0.6592   1.8334
+ Ivac, M/SEC                2160.3   3335.8
+ Isp, M/SEC                 1153.8   3209.2
+
+
+ MASS FRACTIONS
+
+ *CO              0.16042  0.15573  0.07221
+ *CO2             0.08909  0.09646  0.22770
+ *H               0.00129  0.00098  0.00000
+ HO2              0.00001  0.00001  0.00000
+ *H2              0.01188  0.01153  0.01660
+ H2O              0.28875  0.29822  0.27061
+ *NO              0.00677  0.00430  0.00000
+ *N2              0.40971  0.41087  0.41288
+ *O               0.00268  0.00152  0.00000
+ *OH              0.02365  0.01687  0.00000
+ *O2              0.00571  0.00349  0.00000
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
+
+
+
+
+
+
+
+
+
+
+              THEORETICAL ROCKET PERFORMANCE ASSUMING EQUILIBRIUM
+
+           COMPOSITION DURING EXPANSION FROM INFINITE AREA COMBUSTOR
+
+ Pin =   150.0 PSIA
+ CASE = _______________
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ FUEL        CH6N2(L),MMH                 1.0000000     54200.000    298.150
+ OXIDANT     N2O4                         1.0000000         0.000      0.000
+
+ O/F=    2.00000  %FUEL= 33.333333  R,EQ.RATIO= 1.248203  PHI,EQ.RATIO= 1.248203
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7310   636.12
+ P, BAR            10.342   5.9745  0.01626
+ T, K             3194.60  3032.17  1221.71
+ RHO, KG/CU M    8.4878-1 5.2316-1 3.6861-3
+ H, KJ/KG          392.14  -255.23 -4824.12
+ U, KJ/KG         -826.32 -1397.24 -5265.19
+ G, KJ/KG        -38653.9 -37315.9 -19756.5
+ S, KJ/(KG)(K)    12.2225  12.2225  12.2225
+
+ M, (1/n)          21.799   22.076   23.030
+ (dLV/dLP)t      -1.02741 -1.02207 -1.00000
+ (dLV/dLT)p        1.5413   1.4608   1.0000
+ Cp, KJ/(KG)(K)    6.2115   5.7394   1.8361
+ GAMMAs            1.1344   1.1337   1.2447
+ SON VEL,M/SEC     1175.7   1137.9    741.0
+ MACH NUMBER        0.000    1.000    4.359
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   50.000
+ CSTAR, M/SEC               1737.3   1737.3
+ CF                         0.6550   1.8591
+ Ivac, M/SEC                2141.5   3366.5
+ Isp, M/SEC                 1137.9   3229.9
+
+
+ MASS FRACTIONS
+
+ *CO              0.13620  0.12979  0.06150
+ *CO2             0.10440  0.11448  0.22178
+ *H               0.00121  0.00096  0.00000
+ HNO              0.00001  0.00000  0.00000
+ HO2              0.00003  0.00002  0.00000
+ *H2              0.00848  0.00796  0.01007
+ H2O              0.28756  0.29805  0.30099
+ *N               0.00001  0.00000  0.00000
+ *NO              0.01100  0.00797  0.00000
+ NO2              0.00001  0.00000  0.00000
+ *N2              0.40050  0.40192  0.40565
+ *O               0.00472  0.00320  0.00000
+ *OH              0.03185  0.02506  0.00000
+ *O2              0.01401  0.01058  0.00000
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
+
+
+
+
+
+
+
+
+
+
+              THEORETICAL ROCKET PERFORMANCE ASSUMING EQUILIBRIUM
+
+           COMPOSITION DURING EXPANSION FROM INFINITE AREA COMBUSTOR
+
+ Pin =   150.0 PSIA
+ CASE = _______________
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ FUEL        CH6N2(L),MMH                 1.0000000     54200.000    298.150
+ OXIDANT     N2O4                         1.0000000         0.000      0.000
+
+ O/F=    2.20000  %FUEL= 31.250000  R,EQ.RATIO= 1.134730  PHI,EQ.RATIO= 1.134730
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7273   579.44
+ P, BAR            10.342   5.9874  0.01785
+ T, K             3209.04  3054.63  1393.00
+ RHO, KG/CU M    8.7067-1 5.3655-1 3.7235-3
+ H, KJ/KG          367.63  -261.69 -4859.36
+ U, KJ/KG         -820.19 -1377.59 -5338.71
+ G, KJ/KG        -38079.4 -36858.8 -21548.8
+ S, KJ/(KG)(K)    11.9809  11.9809  11.9809
+
+ M, (1/n)          22.463   22.760   24.162
+ (dLV/dLP)t      -1.03139 -1.02692 -1.00000
+ (dLV/dLT)p        1.6185   1.5596   1.0001
+ Cp, KJ/(KG)(K)    6.6114   6.3319   1.7991
+ GAMMAs            1.1303   1.1279   1.2365
+ SON VEL,M/SEC     1158.7   1121.9    769.9
+ MACH NUMBER        0.000    1.000    4.200
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   50.000
+ CSTAR, M/SEC               1718.1   1718.1
+ CF                         0.6530   1.8819
+ Ivac, M/SEC                2116.6   3381.5
+ Isp, M/SEC                 1121.9   3233.3
+
+
+ MASS FRACTIONS
+
+ *CO              0.11513  0.10735  0.04347
+ *CO2             0.11762  0.12984  0.23021
+ *H               0.00106  0.00085  0.00000
+ HNO              0.00001  0.00000  0.00000
+ HO2              0.00005  0.00003  0.00000
+ *H2              0.00621  0.00565  0.00499
+ H2O              0.28164  0.29197  0.32200
+ H2O2             0.00001  0.00000  0.00000
+ *N               0.00001  0.00000  0.00000
+ *NO              0.01519  0.01183  0.00000
+ NO2              0.00001  0.00001  0.00000
+ *N2              0.39222  0.39379  0.39933
+ *O               0.00668  0.00495  0.00000
+ *OH              0.03769  0.03114  0.00000
+ *O2              0.02648  0.02256  0.00000
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
